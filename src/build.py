@@ -196,7 +196,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Valugent", "url": f"{SITE}/",
        "logo": f"{SITE}/apple-touch-icon.png", "email": EMAIL,
-       "description": "Valugent is an AI agent factory building values-driven, trustworthy AI agents.",
+       "description": "Valugent builds trustworthy, values-driven AI agents that check their work and act only within their authority.",
        "slogan": "Values-driven AI agents", "sameAs": ["https://www.linkedin.com/company/valugent/"]}
 
 
@@ -419,7 +419,7 @@ def page(path, title, desc, body, *, schema, here="", home=False):
 {body}
 </main>
 <footer>
-  <span><strong>Valugent</strong> &middot; AI agent factory &middot; in development</span>
+  <span><strong>Valugent</strong> &middot; Trustworthy AI agents &middot; in development</span>
   <span>Contact <a href="mailto:{EMAIL}">{EMAIL}</a></span>
   <span><a href="/approach/">How it works</a> &nbsp; <a href="/principles/">Principles</a> &nbsp; <a href="/notes/">Notes</a></span>
   <span>&copy; 2026 Valugent</span>
@@ -473,13 +473,13 @@ FAQ_LD = {"@type": "FAQPage", "@id": f"{SITE}/#faq", "mainEntity": [
 
 
 # ------------------------------------------------------------------ home
-HOME_DESC = ("Valugent is an AI agent factory building values-driven AI agents that act only within their authority, "
+HOME_DESC = ("Valugent builds trustworthy, values-driven AI agents that act only within their authority, "
              "rest answers on evidence and record every step.")
 HOME = f"""  <section class="hero">
     <canvas id="brain" aria-hidden="true"></canvas>
     <div class="hero-copy">
       <h1><span class="w"><span>Values-driven</span></span><br><span class="w"><span class="shine" style="--d: 0.12s">AI</span></span> <span class="w"><span class="shine" style="--d: 0.22s">agents</span></span></h1>
-      <p class="lede">Valugent is an AI agent factory. It builds AI agents that act only within the authority they are given, rest their answers on evidence, and keep a record of everything they do.</p>
+      <p class="lede">Valugent builds trustworthy AI agents. They act only within the authority they are given, rest their answers on evidence, and keep a record of everything they do.</p>
       <p class="cta"><a class="btn" href="mailto:{EMAIL}?subject=Early%20access">Get early access</a><span>Agents are in development. Leave your email and we will be in touch.</span></p>
     </div>
   </section>
@@ -487,13 +487,13 @@ HOME = f"""  <section class="hero">
   <section class="about" id="about">
     <div>
       <p class="label">What we are building</p>
-      <h2>An AI agent factory you can trust</h2>
+      <h2>AI agents you can trust</h2>
     </div>
     <div class="copy">
-      <p>Valugent is building a factory for AI agents. Each agent starts as a plain written definition: what it is for, what it may do, and what it must never do. The factory turns that definition into a working agent.</p>
+      <p>Valugent is building a factory for AI agents. Each agent starts as a plain written definition: what it is for, what it may do, and what it must never do. Valugent turns that definition into a working agent.</p>
       <p>The aim is an AI agent that behaves the same way on any model, acts only within the authority it was given, and can show what it did. AI models keep getting more powerful, and they are not fully predictable. Valugent supplies what the model lacks: limits, evidence, checks and a record.</p>
       <p>The work is in development. The first agents are being built and tested for our own use.</p>
-      <p><a class="more" href="/approach/">How the AI agent factory works</a></p>
+      <p><a class="more" href="/approach/">How Valugent builds trustworthy AI agents</a></p>
     </div>
   </section>
 
@@ -540,11 +540,11 @@ STEPS = [
      ["Every AI agent begins as a plain written definition, kept as a versioned file. It says what the agent is for, what "
       "it may do, what it must never do, and which actions need a person's approval.",
       "The definition holds no personal data, so it can be read, reviewed and changed like any other document. The "
-      "factory builds the agent from it, the same way every time."]),
+      "agent is built from it, the same way every time."]),
     ("A sealed harness",
      ["The agent works inside a sealed environment. It can reach only the tools its definition allows, through one "
       "gateway that checks each request, and nothing leaves that environment without permission.",
-      "Logins and keys stay with the factory, never with the agent. The model can be as capable as it likes: the harness "
+      "Logins and keys stay with Valugent, never with the agent. The model can be as capable as it likes: the harness "
       "decides where it may go."]),
     ("Judgement built from evidence",
      ["An agent's answers rest on the documents and checks behind them. Figures are checked against their sources, and "
@@ -559,9 +559,9 @@ STEPS = [
       "it. The ledger is built so that a changed or missing entry shows.",
       "It is the proof of what the agent actually did, not the agent's own account of it."]),
     ("Any model, the same agent",
-     ["The factory reaches AI models through a single interface. An agent's definition is not tied to one provider, so "
+     ["Valugent reaches AI models through a single interface. An agent's definition is not tied to one provider, so "
       "it can move between models and keep its limits, checks and record.",
-      "Models get stronger every few months. The factory is built around evidence and checks rather than around today's "
+      "Models get stronger every few months. Valugent is built around evidence and checks rather than around today's "
       "model's weaknesses, so a stronger model makes a better agent, not a riskier one."]),
 ]
 
@@ -574,7 +574,7 @@ def numbered(items):
 
 APPROACH = f"""  <div class="page-head">
     <p class="crumbs"><a href="/">Valugent</a> / How it works</p>
-    <h1>How the AI agent factory works</h1>
+    <h1>How Valugent builds trustworthy AI agents</h1>
     <p class="lede">An AI model is like an untamed dragon: enormous power, not fully predictable, and rented. The Valugent factory supplies the rest: the reins, the rider's judgement and the flight recorder.</p>
   </div>
   <div class="prose">
@@ -610,15 +610,15 @@ PRINCIPLES_HTML = f"""  <div class="page-head">
   <div class="prose">
 {numbered(PRINCIPLES)}
   </div>
-  <div class="next"><p>How the factory holds an agent to them</p><a class="more" href="/approach/">See how it works</a></div>
+  <div class="next"><p>How Valugent holds an agent to them</p><a class="more" href="/approach/">See how it works</a></div>
 """
 
 PAGES = [
-    ("/", "index.html", "Valugent | AI agent factory for trustworthy AI agents", HOME_DESC, HOME,
+    ("/", "index.html", "Valugent | Trustworthy, values-driven AI agents", HOME_DESC, HOME,
      [ORG, {"@type": "WebSite", "@id": f"{SITE}/#site", "name": "Valugent", "url": f"{SITE}/", "publisher": {"@id": f"{SITE}/#org"},
             "inLanguage": "en"}, FAQ_LD], "", True, "1.0"),
-    ("/approach/", "approach/index.html", "How the AI agent factory works | Valugent", APPROACH_DESC, APPROACH,
-     [ORG, crumbs("How it works", "/approach/"), {"@type": "WebPage", "name": "How the AI agent factory works",
+    ("/approach/", "approach/index.html", "How Valugent builds trustworthy AI agents", APPROACH_DESC, APPROACH,
+     [ORG, crumbs("How it works", "/approach/"), {"@type": "WebPage", "name": "How Valugent builds trustworthy AI agents",
                                                    "url": f"{SITE}/approach/", "about": {"@id": f"{SITE}/#org"}}],
      "/approach/", False, "0.8"),
     ("/principles/", "principles/index.html", "Principles for values-driven AI agents | Valugent", PRINCIPLES_DESC,
@@ -700,10 +700,10 @@ NOTES = [{
             "<p>An agent that cannot answer these well may still be impressive. It is not yet one you should let act on "
             "your behalf.</p>"]),
         ("How Valugent approaches it", [
-            "<p>Valugent is an AI agent factory. Every agent it builds starts from a written definition of what it may do "
-            "and must never do, and the factory surrounds the model with the checks above: answers resting on evidence, "
+            "<p>Valugent builds trustworthy AI agents. Every one starts from a written definition of what it may do "
+            "and must never do, and Valugent surrounds the model with the checks above: answers resting on evidence, "
             "independent checks, a rule to refuse rather than guess, approval for each exact action, and a ledger of "
-            "everything the agent does. You can read more about <a href=\"/approach/\">how the factory works</a> and "
+            "everything the agent does. You can read more about <a href=\"/approach/\">how Valugent builds them</a> and "
             "<a href=\"/principles/\">the principles behind it</a>.</p>"]),
     ],
 }]
@@ -770,10 +770,10 @@ principles_md = "\n".join(f"- **{t}.** " + " ".join(ps) for t, ps in PRINCIPLES)
 > {HOME_DESC} Valugent is in development; contact {EMAIL}.
 
 - [Home]({SITE}/): what Valugent is building, and answers to common questions about AI agents
-- [How it works]({SITE}/approach/): how the AI agent factory builds a trustworthy agent, step by step
+- [How it works]({SITE}/approach/): how Valugent builds a trustworthy AI agent, step by step
 - [Principles]({SITE}/principles/): the rules every Valugent agent is built on
 """ + "".join(f"- [{n['title']}]({SITE}/notes/{n['slug']}/): {n['summary']}\n" for n in NOTES) + f"""
-## How the AI agent factory works
+## How Valugent builds trustworthy AI agents
 
 {steps_md}
 
